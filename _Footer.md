@@ -1,0 +1,2 @@
+Este é um projeto livre, para estudo. O Projeto teve origem no Grupo Linguagem de Programação do Telegram
+Toda a documentação do Projeto é distribuída pela Licença de Documentação Livre FDL 1.3 ou superior
